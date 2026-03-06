@@ -61,25 +61,47 @@ export default function PortfolioDetail({ data }) {
                 <img src={item.imageUrl} alt="Project" className="flex w-4/5 sm:w-4/6" />
               </div>
             </Fade>
+
+            {/* ✅ Video Section */}
+            {item.videoUrl && (
+              <Fade bottom delay={300 * 2} triggerOnce>
+                <div className="flex flex-col mt-10 mb-12 mx-8 sm:mx-16 xl:mx-28">
+                  <h1 className="text-3xl text-theme-blue font-bold mb-5">
+                    Project Video
+                  </h1>
+                  <div className="flex justify-center">
+                    <div className="w-full md:w-3/4 lg:w-2/3 aspect-video rounded-lg overflow-hidden shadow-2xl border border-gray-200">
+                      <iframe
+                        src={item.videoUrl}
+                        className="w-full h-full"
+                        allow="autoplay"
+                        title={`${item.title} Video`}
+                      />
+                    </div>
+                  </div>
+                </div>
+              </Fade>
+            )}
+
             {/* Other Pics Section */}
             {item.OtherPics && item.OtherPics.length > 0 && (
-  <Fade bottom delay={300 * 2} triggerOnce>
-    <div className="flex flex-col mt-10 mb-12 mx-8 sm:mx-16 xl:mx-28">
-      <h1 className="text-3xl text-theme-blue font-bold mb-5">
-        Other Project Images
-      </h1>
-      <div className="flex flex-wrap justify-center">
-        {item.OtherPics.map((pic) => (
-          // Use a unique key here, ideally pic itself or some other unique identifier
-          <div key={pic} className="m-2">
-            <img src={pic} alt="Other Pic" className="rounded-xl shadow-xl w-64 h-64 object-cover" />
-          </div>
-        ))}
-      </div>
-    </div>
-  </Fade>
+              <Fade bottom delay={300 * 2} triggerOnce>
+                <div className="flex flex-col mt-10 mb-12 mx-8 sm:mx-16 xl:mx-28">
+                  <h1 className="text-3xl text-theme-blue font-bold mb-5">
+                    Other Project Images
+                  </h1>
+                  <div className="flex flex-wrap justify-center">
+                    {item.OtherPics.map((pic) => (
+                      <div key={pic} className="m-2">
+                        <img src={pic} alt="Other Pic" className="rounded-xl shadow-xl w-64 h-64 object-cover" />
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              </Fade>
             )}
-        <Fade bottom delay={300 * 1} triggerOnce>
+
+            <Fade bottom delay={300 * 1} triggerOnce>
               <div className="flex flex-col mt-16 mb-12 mx-8 sm:mx-16 xl:mx-28">
                 <h1 className="text-3xl text-theme-blue font-bold mb-3">
                   Project Detail
@@ -95,22 +117,21 @@ export default function PortfolioDetail({ data }) {
                   Project Responsibilities
                 </h1>
 
-                <div className="flex flex-row ml-1">
-                  {
-                    item.responsibility.map((responsibility) => (
-                      <div className="mr-4 px-6 py-3 text-theme-purple border border-theme-purple rounded-full shadow-lg">
-                        {responsibility}
-                      </div>
-                    ))
-                  }
+                <div className="flex flex-row ml-1 flex-wrap">
+                  {item.responsibility.map((responsibility) => (
+                    <div key={responsibility} className="mr-4 mb-3 px-6 py-3 text-theme-purple border border-theme-purple rounded-full shadow-lg">
+                      {responsibility}
+                    </div>
+                  ))}
                 </div>
               </div>
 
               <p className="font-light italic text-gray-400 mt-16 mx-8 sm:mx-16 xl:mx-28">
                 {' '}
                 <br />
-                {' '}
-                <Button type="link" href={item.credit} target="_blank" className="text-theme-purple" isExternal>{item.credit}</Button>
+                <Button type="link" href={item.credit} target="_blank" className="text-theme-purple" isExternal>
+                  {item.credit}
+                </Button>
               </p>
             </Fade>
           </div>

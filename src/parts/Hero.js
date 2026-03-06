@@ -2,27 +2,23 @@
 /* eslint-disable react/jsx-filename-extension */
 /* eslint-disable import/extensions */
 import React from "react";
-
 import { Fade } from "react-awesome-reveal";
 
 import Button from "../elements/Button";
-
 import BuildWebsite from "../assets/images/hero/BuildWebsite.png";
 
 export default function Hero() {
   return (
-
     <section className="hero">
-      
       <div className="w-full lg:w-1/2 xl:pl-12 sm:pr-2 mt-8">
         <h1 className="text-5xl sm:text-6xl text-theme-blue font-bold leading-tight mb-5">
-        Arkicool Residential Building Construction <br />
-       
+          Arkicool Residential Building Construction <br />
         </h1>
 
         <p className="font-light text-xl text-gray-400 leading-relaxed mb-16">
-        Cool spaces, strong foundations.
+          Cool spaces, strong foundations.
         </p>
+
         <Fade direction="up" delay={500} triggerOnce>
           <Button
             href="/project"
@@ -47,6 +43,7 @@ export default function Hero() {
           </Button>
         </Fade>
       </div>
+
       <div className="flex pt-5 md:w-fit w-full justify-center items-center order-first md:order-first lg:order-last lg:w-1/2">
         <Fade direction="up" triggerOnce>
           <img className="" src={BuildWebsite} alt="Build Website" />

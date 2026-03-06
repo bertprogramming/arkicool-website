@@ -2,7 +2,7 @@
 
 // Services Img Imports
 import Web from '../assets/images/Services/drafting.jpg';
-import Mobile from '../assets/images/Services/consultant.png';
+// import Mobile from '../assets/images/Services/consultant.png';
 import UIUX from '../assets/images/Services/estimate.jpg';
 import construction from '../assets/images/Services/construction.jpg';
 import engineering from '../assets/images/Services/engineering.jpg';
@@ -17,7 +17,7 @@ import Surtido from '../assets/images/Portfolio/3b.jpg';
 import ManagementApp from '../assets/images/Portfolio/8.jpg';
 import pagibig from '../assets/images/Portfolio/pagibig.png';
 import Airconserivce from '../assets/images/Portfolio/aircon.jpeg';
-import lightingservice from '../assets/images/Portfolio/lighting services.jpeg';
+// import lightingservice from '../assets/images/Portfolio/lighting services.jpeg';
 import signage2 from '../assets/images/Portfolio/signage2.jpeg';
 import signage3 from '../assets/images/Portfolio/signage3.jpeg';
 import signage4 from '../assets/images/Portfolio/signage4.jpeg';
@@ -42,7 +42,53 @@ import lightingservice4 from '../assets/images/Portfolio/lighting4.jpeg';
 import lightingservice5 from '../assets/images/Portfolio/lighting5.jpeg';
 import lightingservice6 from '../assets/images/Portfolio/lighting6.jpeg';
 import lightingservice7 from '../assets/images/Portfolio/lighting7.jpeg';
-
+import lightingservice8 from '../assets/images/Portfolio/savemorehero.jpg';
+import life1 from '../assets/images/Portfolio/4life1.jpg';
+import life2 from '../assets/images/Portfolio/4life2.jpg';
+import life3 from '../assets/images/Portfolio/4life3.jpg';
+import life4 from '../assets/images/Portfolio/4life4.jpg';
+import resi1 from '../assets/images/Portfolio/3-storey/1.jpg';
+import resi2 from '../assets/images/Portfolio/3-storey/2.jpg';
+import resi3 from '../assets/images/Portfolio/3-storey/3.jpg';
+import resi4 from '../assets/images/Portfolio/3-storey/4.jpg';
+import resi5 from '../assets/images/Portfolio/3-storey/5.jpg';
+import resi6 from '../assets/images/Portfolio/3-storey/6.jpg';
+import resi7 from '../assets/images/Portfolio/3-storey/7.jpg';
+import resi8 from '../assets/images/Portfolio/3-storey/8.jpg';
+import resi9 from '../assets/images/Portfolio/3-storey/9.jpg';
+import resi10 from '../assets/images/Portfolio/3-storey/10.jpg';
+import resi11 from '../assets/images/Portfolio/3-storey/11.jpg';
+import laygo1 from '../assets/images/Portfolio/Laygo/Laygo1.jpg';
+import laygo2 from '../assets/images/Portfolio/Laygo/Laygo2.jpg';
+import laygo3 from '../assets/images/Portfolio/Laygo/Laygo3.jpg';
+import laygo4 from '../assets/images/Portfolio/Laygo/Laygo4.jpg';
+import laygo5 from '../assets/images/Portfolio/Laygo/Laygo5.jpg';
+import laygo6 from '../assets/images/Portfolio/Laygo/Laygo6.jpg';
+import laygo7 from '../assets/images/Portfolio/Laygo/Laygo7.jpg';
+import naguit1 from '../assets/images/Portfolio/Naguit/front.JPG';
+import naguit2 from '../assets/images/Portfolio/Naguit/Naguit2.JPG';
+import naguit3 from '../assets/images/Portfolio/Naguit/Naguit3.JPG';
+import naguit4 from '../assets/images/Portfolio/Naguit/Naguit4.JPG';
+import naguit5 from '../assets/images/Portfolio/Naguit/Naguit5.JPG';
+import nook1 from '../assets/images/Portfolio/nook1.JPG';
+import nook2 from '../assets/images/Portfolio/nook2.JPG';
+import nook3 from '../assets/images/Portfolio/nook3.JPG';
+import nook4 from '../assets/images/Portfolio/nook4.JPG';
+import nook5 from '../assets/images/Portfolio/nook5.JPG';
+import nook6 from '../assets/images/Portfolio/nook6.JPG';
+import Vimana1 from '../assets/images/Portfolio/Vimana1.png';
+import Vimana2 from '../assets/images/Portfolio/Vimana2.JPG';
+import Vimana3 from '../assets/images/Portfolio/Vimana3.JPG';
+import Vimana4 from '../assets/images/Portfolio/VImana4.JPG';
+import twostorey1 from '../assets/images/Portfolio/2storey1.jpeg';
+import twostorey2 from '../assets/images/Portfolio/2store2.jpeg';
+import twostorey3 from '../assets/images/Portfolio/2storey3.jpeg';
+import twostorey4 from '../assets/images/Portfolio/2storey4.jpeg';
+import twostorey5 from '../assets/images/Portfolio/2storey5.jpeg';
+import twostorey6 from '../assets/images/Portfolio/2storey6.jpeg';
+import twostorey7 from '../assets/images/Portfolio/2storey7.jpeg';
+import twostorey8 from '../assets/images/Portfolio/2storey8.jpeg';
+import twostorey9 from '../assets/images/Portfolio/2storey9.jpeg';
 // Advantages
 import Communicative from '../assets/images/Advantages/Communicative.png';
 import Collaborative from '../assets/images/Advantages/Collaborative.png';
@@ -66,16 +112,17 @@ import Backend2 from '../assets/images/TeamMembers/Marketing.jpg';
 import OtherTeam1 from "../assets/images/TeamMembers/OtherTeam1.jpeg";
 import OtherTeam2 from "../assets/images/TeamMembers/OtherTeam2.jpeg";
 import OtherTeam3 from "../assets/images/TeamMembers/OtherTeam3.jpeg";
+import jrarchitech from "../assets/images/TeamMembers/JuniorArchitech.jpeg";
 
 export const Services = [
   {
-    title: 'Design and Drafting / Drawing',
+    title: 'Design and Drafting / Drawing', 
     imageUrl: Web,
     animation: 'left',
   },
   {
     title: 'Design Consultancy',
-    imageUrl: Mobile,
+    imageUrl: Stream,
     animation: 'up',
   },
   {
@@ -101,6 +148,167 @@ export const Services = [
 ];
 
 export const Portfolios = [
+  {
+    id: 'Two-storey Cavite Project',
+    title: 'Two-storey Residential Project',
+    imageUrl: twostorey1,
+    OtherPics: [
+      twostorey2,
+      twostorey3,
+      twostorey4,
+      twostorey5,
+      twostorey6,
+      twostorey7,                 
+      twostorey8,
+      twostorey9,
+    ],
+
+    type: 'A modern two-storey residential project',
+    details: "",
+    responsibility: [
+      'Construction',
+      'Architecture',
+      'Lighting Fixtures',
+      'Aircon Services',
+    ],
+
+  },
+  {
+    id: 'Naguit Columbarium',
+    title: 'Naguit Columbarium',
+    imageUrl: naguit1,
+    OtherPics: [
+      naguit2,
+      naguit3,
+      naguit4,
+      naguit5,
+    ],
+    type: 'A serene and modern columbarium project',
+    details: "A serene and modern columbarium project",
+    responsibility: [
+      'Construction',
+      'Architecture',
+    ],
+
+  },
+  {
+    id: 'The Nook Project',
+    title: 'The Nook Cafe',
+    imageUrl: nook1,
+    OtherPics: [
+      nook2,
+      nook3,
+      nook4,
+      nook5,
+      nook6,
+    ],
+    type: 'A cozy and modern cafe project',
+    details: "A cozy and modern cafe project",
+    responsibility: [
+      'Construction',
+      'Architecture',
+    ],
+  },
+  {
+    id: 'Vimana Project',
+    title: 'Vimana Project',
+    imageUrl: Vimana1,
+    OtherPics: [
+      Vimana2,
+      Vimana3,
+      Vimana4,
+    ],
+    type: 'A modern residential and commercial project',
+    details: "A modern residential and commercial project",
+    responsibility: [
+      'Construction',
+      'Architecture',
+      'Ligthing Fixtures',
+    ],
+
+  },
+  {
+    id: '3-storey Cainta Project',
+    title: '3-storey Residential Project',
+    imageUrl: resi1,
+    OtherPics: [
+      resi2,
+      resi3,
+      resi4,
+      resi5,
+      resi6,
+      resi7,                 
+      resi8,
+      resi9,
+      resi10,
+      resi11,
+    ],
+
+    type: 'An elegant and modern residential project',
+    details: "",
+    responsibility: [
+      'Construction',
+      'Architecture',
+    ],
+  },
+  {
+    id: 'Laygo Project',
+    title: 'Laygo Project',
+    imageUrl: laygo1,
+    OtherPics: [
+      laygo2,
+      laygo3,
+      laygo4,
+      laygo5,
+      laygo6,
+      laygo7,
+    ],
+
+    type: 'An elegant and modern residential project',
+    details: "",
+    responsibility: [
+      'Construction',
+      'Architecture',
+    
+    ],
+    videoUrl: "https://drive.google.com/file/d/1H2B9bT4MTtFdVe8ea1EDyEim5REOqHbt/preview",
+  },
+  {
+    id: 'asd1293ulkmnbj3',
+    title: 'Lighting Fixtures',
+    imageUrl: lightingservice8,
+    OtherPics: [
+      Airconservice1,
+      lightingservice2,
+      lightingservice3,
+      lightingservice4,   
+      lightingservice5,
+      lightingservice6,
+      lightingservice7,                 
+    ],
+
+    type: 'Supply & Installation of Lighting Fixtures',
+    details: "In November 2024, we successfully delivered and supplied lighting futures for the renovation of SM Savemore in Sta Cruz, Ilocos Sur. covering both the leaked areas and the entire supermarket. Our team provided high-quality lighting solution that met the project's requirements, insuring functionality and efficiency throughout the store's new design",
+    responsibility: [
+      'Lighting Fixtures',
+    ],
+  },
+  {
+    id: '4life',
+    title: '4Life Aircon Installation',
+    imageUrl: life2,
+    OtherPics: [
+      life1,
+      life3,
+      life4,               
+    ],
+    type: 'Airconditioning Services',
+    details: "",
+    responsibility: [
+      'Aircon Services',
+    ],
+    videoUrl: "https://drive.google.com/file/d/1zf_h4ux3s6yZamjGUmr1aXhlUHnwRc9g/preview", // ✅ use preview link
+  },
   {
     id: 'asd1293uasdads1',
     title: '"Escasa Residence" 3-storey residence',
@@ -282,27 +490,6 @@ export const Portfolios = [
       'Aircon Services',
     ],
   },
-
-  {
-    id: 'asd1293ulkmnbj3',
-    title: 'Lighting Fixtures',
-    imageUrl: lightingservice,
-    OtherPics: [
-      Airconservice1,
-      lightingservice2,
-      lightingservice3,
-      lightingservice4,   
-      lightingservice5,
-      lightingservice6,
-      lightingservice7,                 
-    ],
-
-    type: 'Supply & Installation of Lighting Fixtures',
-    details: "In November 2024, we successfully delivered and supplied lighting futures for the renovation of SM Savemore in Sta Cruz, Ilocos Sur. covering both the leaked areas and the entire supermarket. Our team provided high-quality lighting solution that met the project's requirements, insuring functionality and efficiency throughout the store's new design",
-    responsibility: [
-      'Lighting Fixtures',
-    ],
-  },
 ];
 
 export const Advantages = [
@@ -388,6 +575,13 @@ export const TeamMembers = [
     imageUrl: Frontend2,
     bio: "Motivated and result-driven 4th year Financial Management student at Rizal Technological University. l am passionate  about learning and applying the principles and practice of finance and accounting in various contexts. I have consistently made the Academic Achiever list, demonstrating my commitment and excellence in my study. I have gained valuable job experience and Accounting & Financial specialist at Arkicool Residential Building construction. where I worked with the Accounting & Finance team. I was  able to apply the concepts and skills that I learned in school, such as preparing invoices, recording accounts, and generating reports. I also developed my work  ethic, attention to detail, and communication skills, while working collaboratively with my supervisor and colleagues. ",
   },
+  {
+    name: 'Arch. Shane Reyes',
+    position: 'Junior Architech',
+    imageUrl: jrarchitech,
+    bio: "Architecture graduate with a strong foundation in design, planning, and project documentation. Skilled in CAD software, 3D modeling, and architectural visualization, with a passion for creating functional and sustainable spaces.",
+  },
+
   {
     name: 'Ms. Elemily Narvasa Visco',
     position: 'Accounting & Human Resource Manager',

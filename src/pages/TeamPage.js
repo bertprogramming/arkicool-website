@@ -9,6 +9,8 @@ import HeroTeam from 'parts/HeroTeam';
 import AllTeam from 'parts/AllTeam';
 import OtherTeam from 'parts/OtherTeam';  // Import OtherTeam.js
 import Footer from 'parts/Footer';
+import VideoShowcase from "parts/VideoShowcase";
+import Internship from "parts/Internship";
 
 import { TeamMembers, OtherTeamMembers } from 'json/landingPageData';
 
@@ -23,7 +25,9 @@ export default class TeamPage extends Component {
         <Header />
         <HeroTeam />
         <AllTeam data={TeamMembers} />
+        <VideoShowcase />
         <OtherTeam data={OtherTeamMembers} />  {/* Add OtherTeam component */}
+        <Internship />      
         <Footer />
       </>
     );

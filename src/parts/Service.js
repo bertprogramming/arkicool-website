@@ -11,7 +11,6 @@ export default function Service({ data }) {
   return (
     <div className="bg-gray-50">
       <div className="container mx-auto pt-20 pb-28">
-        .0
         <Fade direction="right" triggerOnce>
           <h1 className="text-5xl text-theme-blue text-center font-bold">Our Services</h1>
         </Fade>
@@ -28,8 +27,12 @@ export default function Service({ data }) {
               <Fade direction={item.animation} delay={50 * index} key={index} triggerOnce>
             <div className="h-full">
           <div className="bg-white group rounded-2xl shadow-2xl border border-light-theme-purple transform transition duration-500 hover:scale-105 h-[400px] flex flex-col">
-            <div className="h-2/3">
-              <img src={item.imageUrl} alt="Service" className="w-full h-full object-cover rounded-t-2xl" />
+          <div className="h-2/3 p-4">
+           <img
+             src={item.imageUrl}
+             alt="Service"
+             className="w-full h-full object-cover rounded-xl border border-gray-200"
+           />
             </div>
             <div className="h-1/3 flex items-center justify-center">
               <h2 className="text-theme-blue text-center text-xl py-4 px-2">{item.title}</h2>

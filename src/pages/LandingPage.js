@@ -15,6 +15,7 @@ import Advantage from 'parts/Advantage';
 import Testimonial from 'parts/Testimonial';
 import Discuss from 'parts/Discuss';
 import Footer from 'parts/Footer';
+import VideoShowcase from 'parts/Videoboost'; 
 
 export default class LandingPage extends Component {
   constructor(props) {
@@ -52,6 +53,7 @@ export default class LandingPage extends Component {
       <>
         <Header />
         <Hero />
+            <VideoShowcase />
         <Service data={Services} />
         <Portfolio data={Portfolios} />
         <Advantage data={Advantages} />
